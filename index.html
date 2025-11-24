@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="data:image/png;base64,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"
+                alt="">
+        </div>
+        <nav>
+            <a href="#container">Home</a>
+            <a href="#container1">Services
+            <a href="#container2">About</a>
+            <a href="#container3">Contact Us</a>
+        </nav>
+    </header>
+    <section class="welcome">
+        <img class="img1"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s" alt="">
+        <div class="text">
+            <h2>
+                Welcome to SIIG Student Tasks
+            </h2> <br>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae minus alias optio, adipisci quisquam nemo
+                nisi cupiditate blanditiis iure sed aspernatur quos vel odio magnam nihil sapiente deserunt. Obcaecati,
+                omnis!
+                Unde tenetur reprehenderit non aliquam temporibus? Fugiat veniam, libero quas voluptas vitae obcaecati
+                corrupti facere similique architecto dolor est doloribus mollitia! Perferendis provident expedita
+                delectus, sint distinctio ut consequatur fugit.
+                Recusandae dolores a dicta voluptate quis velit iusto fuga. Nihil placeat veritatis id in quis
+                dignissimos unde quaerat. Voluptatum vel mollitia nulla! Tempore cupiditate atque error fugit distinctio
+                asperiores voluptatibus.
+                Alias optio vero neque consequuntur eaque doloribus obcaecati excepturi dicta ab, similique repellendus,
+                architecto rerum, tenetur enim in. Hic facere nobis sint optio enim praesentium repudiandae dicta autem.
+                Officiis, illo.
+
+            </p>
+        </div>
+    </section>
+
+    <section class="welcome2">
+        <div class="text">
+            <h2>
+                Welcome to SIIG Student Tasks
+            </h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi totam expedita quo? Exercitationem
+                explicabo deserunt accusantium quae. Repellendus ipsum deleniti at tempora minima. Facere nemo molestias
+                doloribus, repellendus ipsa ea?
+                Ipsam ad adipisci deleniti aspernatur, neque, mollitia magnam sunt hic magni asperiores quisquam cum
+                quaerat eius quod quos officia quae, id ipsa exercitationem eveniet fugiat amet natus! Quo, minima
+                dicta!
+                Autem expedita officiis mollitia eligendi hic. Odit repudiandae, minus ab enim soluta omnis? Earum
+                minima itaque esse repellendus autem commodi iure nostrum accusamus quidem ea error, reiciendis
+                laudantium nihil eius.
+                Maiores fuga quo pariatur perspiciatis voluptatem doloremque iusto placeat non, sunt libero unde veniam
+                rem consectetur qui consequuntur amet minus officia eos id recusandae expedita nemo reprehenderit.
+                Cupiditate, eos voluptatibus.
+            </p>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s" alt="">
+
+    </section>
+    <section class="welcome3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s" alt="">
+        <div>
+            <h2>
+                Welcome to SIIG Student Tasks
+            </h2>
+            <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora ea non totam voluptas reiciendis quae
+                velit natus sunt, aperiam asperiores quod quisquam delectus blanditiis doloribus fuga aliquam inventore
+                suscipit perspiciatis!
+                Asperiores, iusto doloremque exercitationem fugit doloribus sint praesentium, magnam at ipsum distinctio
+                ratione neque ut reprehenderit eligendi harum accusamus reiciendis error assumenda! Quibusdam esse quae
+                optio tempora laborum dolor et.
+                Ut necessitatibus dicta culpa unde nostrum obcaecati perferendis ex iure nemo saepe illum quasi
+                molestiae, itaque soluta, corrupti dolores doloremque ullam veritatis. Ut repellat, explicabo itaque
+                quos error voluptate temporibus.
+                Possimus at provident consectetur ut corporis? Facere delectus sequi ullam pariatur deserunt labore
+                doloribus veritatis, ratione similique ipsam dolorum odio autem enim tenetur debitis amet porro fugit
+                sed provident aut?
+                Beatae sequi corrupti quam quibusdam velit facere doloremque sapiente, excepturi cumque deleniti?
+                Officiis iure nostrum omnis voluptatem inventore. Ratione quae illo quidem. Placeat doloribus dolore, ut
+                pariatur temporibus aut repudiandae.
+            </p>
+        </div>
+    </section>
+
+    <section class="welcome4">
+        <div>
+            <h2>Welcome to SIIG Student Tasks</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam quaerat nisi quos voluptates nemo at
+                maiores maxime adipisci alias laborum necessitatibus voluptate cum libero natus tempore, incidunt
+                laudantium, quam illum!
+                Laborum assumenda sequi ex, quod accusantium quis sed inventore voluptatum quibusdam commodi ab nemo
+                nihil expedita facilis atque officia, molestiae quia porro. Sapiente suscipit veritatis magni autem sunt
+                harum iste?
+                Veritatis accusamus omnis doloremque veniam laborum totam eveniet neque optio debitis esse, harum
+                dolorum minima at excepturi quibusdam aspernatur laudantium fugit nostrum quos hic voluptate nemo sunt
+                recusandae nam? Quia?
+                Non, saepe repellat distinctio id consequatur quae nisi mollitia ipsa consectetur officiis harum
+                quisquam totam, dicta voluptatem suscipit quis. Eaque officiis mollitia inventore, magnam vel unde sit
+                doloremque laudantium suscipit!
+                Inventore laudantium sed eum a nostrum consequatur atque recusandae quam ab pariatur aperiam nihil
+                itaque distinctio dolorem, commodi quos harum dolor in voluptatibus quia eos aut maiores et molestias!
+                Corporis.
+            </p>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s" alt="">
+    </section>
+    <div class="tasks">
+        <h2>
+            Upcoming Tasks
+        </h2>
+    </div> <br>
+    <table>
+        <tr>
+            <th>Tasks</th>
+            <th>Due Date</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>
+                Math Assignment
+            </td>
+            <td>2025-06-10</td>
+            <td>Pending</td>
+
+        </tr>
+        <tr>
+            <td>Science Project</td>
+            <td>2025-06-15</td>
+            <td>In Progress</td>
+        </tr>
+        <tr>
+            <td>English Essay</td>
+            <td>2025-06-12</td>
+            <td>Completed</td>
+        </tr>
+    </table>
+    <button class="scroll-top">
+        <a href="#">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="Arrow-Up--Streamline-Solar-Ar" height="24" width="24">
+  <desc>
+    Arrow Up Streamline Icon: https://streamlinehq.com
+  </desc>
+  <path d="m12 20 0 -16m0 0 6 6m-6 -6 -6 6" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</a>
+</button> <br>
+    <footer>
+        <p>
+            &copy 2025 SSIG Student Tasks. All rights reserved.
+        </p>
+    </footer>
+</body>
+
+</html>
